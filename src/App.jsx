@@ -84,7 +84,7 @@ const journalEntries = [
   },
   {
     category: "THE KIDS EDIT",
-    title: "20 Kids Haircut Styles",
+    title: "20 Boys Haircut Styles",
     date: "December 17, 2026",
     image:
       "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1100&q=85",
@@ -145,26 +145,26 @@ const trendingWomenStyles = [
 ];
 
 const kidsHaircuts = [
-  ["Classic Buzz Cut", "A close, even cut that stays neat with almost no styling.", "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85"],
-  ["Textured Crop", "Short, soft texture that works for busy school mornings.", "https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=700&q=85"],
-  ["Kids Low Fade", "A clean low fade with an easy length left on top.", "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85"],
-  ["Side Part", "A simple, polished part for a tidy everyday look.", "https://images.unsplash.com/photo-1517832606299-7ae9b72a186d?auto=format&fit=crop&w=700&q=85"],
-  ["Curly Top Fade", "Curls stay soft and defined above a neat fade.", "https://images.unsplash.com/photo-1536520002442-39764a41e987?auto=format&fit=crop&w=700&q=85"],
-  ["Classic Taper", "Gradual sides and back keep the haircut balanced.", "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85"],
-  ["Short Curls", "Natural curls are shaped short for simple upkeep.", "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=85"],
-  ["French Crop", "A straight, soft fringe pairs with clipped sides.", "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"],
-  ["Crew Cut", "An even, practical cut with just enough length on top.", "https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=85"],
-  ["Spiky Short Hair", "A little product creates playful definition.", "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=700&q=85"],
-  ["Long Top Short Sides", "Extra top length gives room for a simple sweep.", "https://images.unsplash.com/photo-1566492031773-4f4e44671d66?auto=format&fit=crop&w=700&q=85"],
-  ["Wavy Fringe", "A soft fringe lets natural waves fall across the forehead.", "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85"],
-  ["Bowl Cut", "A rounded outline brings back this clean, modern shape.", "https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=700&q=85"],
-  ["Afro Fade", "Coils stay full on top with a neatly faded outline.", "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=700&q=85"],
-  ["Slick Back", "Short layers are combed back for a neat finish.", "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=85"],
-  ["Caesar Cut", "A short, level fringe keeps styling quick and easy.", "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85"],
-  ["Drop Fade", "The fade curves neatly behind the ear.", "https://images.unsplash.com/photo-1545167622-3a6ac756afa4?auto=format&fit=crop&w=700&q=85"],
-  ["Messy Fringe", "A relaxed, tousled fringe works with natural movement.", "https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=700&q=85"],
-  ["Temple Fade", "Short sides highlight a soft crop through the top.", "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"],
-  ["Mohawk Fade", "A compact mohawk shape keeps the sides controlled.", "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=85"],
+  ["Classic Buzz Cut", "A close, even cut that stays neat with almost no styling.", "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=85"],
+  ["Textured Crop", "Short, soft texture that works for busy school mornings.", "https://images.unsplash.com/photo-1519456264917-42d0aa2e0625?auto=format&fit=crop&w=700&q=85"],
+  ["Kids Low Fade", "A clean low fade with an easy length left on top.", "https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=700&q=85"],
+  ["Side Part", "A simple, polished part for a tidy everyday look.", "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=85"],
+  ["Curly Top Fade", "Curls stay soft and defined above a neat fade.", "https://images.unsplash.com/photo-1542810634-71277d95dcbb?auto=format&fit=crop&w=700&q=85"],
+  ["Classic Taper", "Gradual sides and back keep the haircut balanced.", "https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=700&q=85"],
+  ["Short Curls", "Natural curls are shaped short for simple upkeep.", "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=700&q=85"],
+  ["French Crop", "A straight, soft fringe pairs with clipped sides.", "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=700&q=85"],
+  ["Crew Cut", "An even, practical cut with just enough length on top.", "https://images.unsplash.com/photo-1602030028438-4cf153cbae9e?auto=format&fit=crop&w=700&q=85"],
+  ["Spiky Short Hair", "A little product creates playful definition.", "https://images.unsplash.com/photo-1604917621956-10dfa7cce2e4?auto=format&fit=crop&w=700&q=85"],
+  ["Long Top Short Sides", "Extra top length gives room for a simple sweep.", "https://images.unsplash.com/photo-1607453998774-d287aa1caae4?auto=format&fit=crop&w=700&q=85"],
+  ["Wavy Fringe", "A soft fringe lets natural waves fall across the forehead.", "https://images.unsplash.com/photo-1610895666171-a268c815c019?auto=format&fit=crop&w=700&q=85"],
+  ["Bowl Cut", "A rounded outline brings back this clean, modern shape.", "https://images.unsplash.com/photo-1618018253952-6f7c0b3a5d03?auto=format&fit=crop&w=700&q=85"],
+  ["Afro Fade", "Coils stay full on top with a neatly faded outline.", "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=700&q=85"],
+  ["Slick Back", "Short layers are combed back for a neat finish.", "https://images.unsplash.com/photo-1529257414772-1960b7bea4eb?auto=format&fit=crop&w=700&q=85"],
+  ["Caesar Cut", "A short, level fringe keeps styling quick and easy.", "https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=700&q=85"],
+  ["Drop Fade", "The fade curves neatly behind the ear.", "https://images.unsplash.com/photo-1535571393765-ea6e4a0b5a1f?auto=format&fit=crop&w=700&q=85"],
+  ["Messy Fringe", "A relaxed, tousled fringe works with natural movement.", "https://images.unsplash.com/photo-1491013516836-7db643ee125a?auto=format&fit=crop&w=700&q=85"],
+  ["Temple Fade", "Short sides highlight a soft crop through the top.", "https://images.unsplash.com/photo-1489710437720-ebb67ec84dd2?auto=format&fit=crop&w=700&q=85"],
+  ["Mohawk Fade", "A compact mohawk shape keeps the sides controlled.", "https://images.unsplash.com/photo-1484665754802-51b3c75e4d67?auto=format&fit=crop&w=700&q=85"],
 ];
 
 function App() {
@@ -570,8 +570,8 @@ function App() {
         <section className="kids-haircuts-section section-wrap" id="kids-haircuts">
           <div className="kids-haircuts-heading">
             <div>
-              <p className="eyebrow">THE KIDS EDIT — HAIRCUTS</p>
-              <h2>20 Kids Haircut<br /><em>Styles.</em></h2>
+              <p className="eyebrow">THE BOYS EDIT — HAIRCUTS</p>
+              <h2>20 Boys Haircut<br /><em>Styles.</em></h2>
             </div>
             <p>
               Comfortable, neat, and easy to maintain. These haircut ideas balance a polished shape
