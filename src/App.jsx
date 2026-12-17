@@ -74,12 +74,13 @@ const journalEntries = [
     href: "#low-fade",
   },
   {
-    category: "GOOD HABITS",
-    title: "A kinder, simpler routine for your scalp",
-    date: "October 08, 2025",
+    category: "THE TREND EDIT",
+    title: "20 Trending Hairstyles for Women",
+    date: "December 17, 2026",
     image:
-      "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=1100&q=85",
-    alt: "Woman enjoying a quiet moment outdoors",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85",
+    alt: "Woman with a polished, modern hairstyle",
+    href: "#trending-women",
   },
   {
     category: "PEOPLE",
@@ -92,31 +93,54 @@ const journalEntries = [
 ];
 
 const lowFadeStyles = [
-  ["Classic Low Fade", "A clean taper that starts just above the ear."],
-  ["Textured Crop", "Choppy length on top with a soft, low fade."],
-  ["Low Fade Quiff", "A polished quiff with an easy everyday taper."],
-  ["Buzz Cut Fade", "A close crop made sharper with a gradual blend."],
-  ["Side Part Fade", "Classic structure with a modern, understated edge."],
-  ["Curly Top Fade", "Natural texture kept long above a tight fade."],
-  ["Low Skin Fade", "Smooth scalp contrast with a controlled blend."],
-  ["French Crop Fade", "A blunt fringe balances a softly faded back."],
-  ["Pompadour Fade", "Volume at the front meets a clean low taper."],
-  ["Wavy Fringe Fade", "Loose fringe texture over a neat low fade."],
-  ["Comb Over Fade", "A tailored comb-over with seamless side detail."],
-  ["Tapered Afro Fade", "Shape and definition for naturally coily hair."],
-  ["Slicked Back Fade", "An elongated top styled back over a crisp fade."],
-  ["Short Textured Fringe", "A low-maintenance fringe with relaxed texture."],
-  ["Low Fade Mullet", "Short sides, lived-in top, and a longer back."],
-  ["Mohawk Fade", "A restrained mohawk that keeps the sides sharp."],
-  ["Temple Fade", "A subtle fade concentrated around the temples."],
-  ["Spiky Hair Fade", "Defined spikes for a playful, high-impact finish."],
-  ["Drop Fade", "The fade dips behind the ear for extra contour."],
-  ["Mid-Length Sweep", "Airy length swept to one side with a low fade."],
-  ["Military Fade", "Minimal, practical, and exceptionally neat."],
-  ["Messy Crop Fade", "Ruffled texture that looks better without overstyling."],
-  ["Bro Flow Fade", "Longer layers that flow back into a low taper."],
-  ["Hard Part Low Fade", "A precise shaved line adds definition."],
-  ["Low Fade with Beard", "Balanced facial hair makes the fade feel seamless."],
+  ["Classic Low Fade", "A clean taper that starts just above the ear.", "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85"],
+  ["Textured Crop", "Choppy length on top with a soft, low fade.", "https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=700&q=85"],
+  ["Low Fade Quiff", "A polished quiff with an easy everyday taper.", "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85"],
+  ["Buzz Cut Fade", "A close crop made sharper with a gradual blend.", "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85"],
+  ["Side Part Fade", "Classic structure with a modern, understated edge.", "https://images.unsplash.com/photo-1517832606299-7ae9b72a186d?auto=format&fit=crop&w=700&q=85"],
+  ["Curly Top Fade", "Natural texture kept long above a tight fade.", "https://images.unsplash.com/photo-1536520002442-39764a41e987?auto=format&fit=crop&w=700&q=85"],
+  ["Low Skin Fade", "Smooth scalp contrast with a controlled blend.", "https://images.unsplash.com/photo-1531384698654-7f6e477ca221?auto=format&fit=crop&w=700&q=85"],
+  ["French Crop Fade", "A blunt fringe balances a softly faded back.", "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"],
+  ["Pompadour Fade", "Volume at the front meets a clean low taper.", "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85"],
+  ["Wavy Fringe Fade", "Loose fringe texture over a neat low fade.", "https://images.unsplash.com/photo-1566492031773-4f4e44671d66?auto=format&fit=crop&w=700&q=85"],
+  ["Comb Over Fade", "A tailored comb-over with seamless side detail.", "https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=85"],
+  ["Tapered Afro Fade", "Shape and definition for naturally coily hair.", "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=700&q=85"],
+  ["Slicked Back Fade", "An elongated top styled back over a crisp fade.", "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=85"],
+  ["Short Textured Fringe", "A low-maintenance fringe with relaxed texture.", "https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=700&q=85"],
+  ["Low Fade Mullet", "Short sides, lived-in top, and a longer back.", "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=85"],
+  ["Mohawk Fade", "A restrained mohawk that keeps the sides sharp.", "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85"],
+  ["Temple Fade", "A subtle fade concentrated around the temples.", "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"],
+  ["Spiky Hair Fade", "Defined spikes for a playful, high-impact finish.", "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=700&q=85"],
+  ["Drop Fade", "The fade dips behind the ear for extra contour.", "https://images.unsplash.com/photo-1545167622-3a6ac756afa4?auto=format&fit=crop&w=700&q=85"],
+  ["Mid-Length Sweep", "Airy length swept to one side with a low fade.", "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=85"],
+  ["Military Fade", "Minimal, practical, and exceptionally neat.", "https://images.unsplash.com/photo-1583864697784-a0efc8379f70?auto=format&fit=crop&w=700&q=85"],
+  ["Messy Crop Fade", "Ruffled texture that looks better without overstyling.", "https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=700&q=85"],
+  ["Bro Flow Fade", "Longer layers that flow back into a low taper.", "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85"],
+  ["Hard Part Low Fade", "A precise shaved line adds definition.", "https://images.unsplash.com/photo-1506794771507-c9a7adf1eb3e?auto=format&fit=crop&w=700&q=85"],
+  ["Low Fade with Beard", "Balanced facial hair makes the fade feel seamless.", "https://images.unsplash.com/photo-1530268729831-4b0b9e170218?auto=format&fit=crop&w=700&q=85"],
+];
+
+const trendingWomenStyles = [
+  ["Butterfly Layers", "Airy face-framing layers with plenty of movement.", "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85"],
+  ["Modern Shag", "Soft, lived-in layers and an easy fringe.", "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85"],
+  ["French Bob", "A chin-length bob with a subtle, undone finish.", "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=85"],
+  ["Quiet Luxury Bob", "A polished blunt cut that falls around the jaw.", "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=85"],
+  ["Curly Wolf Cut", "Short crown volume blends into playful curl lengths.", "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=85"],
+  ["Slicked Back Bun", "A clean, smooth style that keeps hair secure.", "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=85"],
+  ["Textured Pixie", "A short cut shaped with soft, piecey texture.", "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=85"],
+  ["Italian Bob", "A fuller, rounded bob with structured ends.", "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=85"],
+  ["Birkin Bangs", "Light fringe with loose, collarbone-grazing lengths.", "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=85"],
+  ["90s Flippy Ends", "Smooth layers turn outward for retro movement.", "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=700&q=85"],
+  ["Coily Shaped Fro", "Balanced volume with strong natural texture.", "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=85"],
+  ["Claw Clip Twist", "An effortless updo that works for medium lengths.", "https://images.unsplash.com/photo-1512316609839-ce289d3eba0a?auto=format&fit=crop&w=700&q=85"],
+  ["Layered Lob", "A long bob lifted by effortless face-framing layers.", "https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=700&q=85"],
+  ["Ribbon Braided Pony", "A neat ponytail finished with a soft ribbon detail.", "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=85"],
+  ["Bouncy Blowout", "High shine and rounded volume from root to ends.", "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=700&q=85"],
+  ["Side Swept Curls", "Defined curls with dramatic side volume.", "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=85"],
+  ["Micro Fringe", "A bold short fringe paired with sleek lengths.", "https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=700&q=85"],
+  ["Soft Ballet Bun", "A polished low bun with face-framing softness.", "https://images.unsplash.com/photo-1517365830460-955ce3ccd263?auto=format&fit=crop&w=700&q=85"],
+  ["Copper Waves", "Deep, warm waves that make the cut feel vivid.", "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=85"],
+  ["Grown-Out Layers", "Relaxed layers designed to look good between cuts.", "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=700&q=85"],
 ];
 
 function App() {
@@ -466,9 +490,12 @@ function App() {
           </div>
 
           <div className="low-fade-list" aria-label="25 low fade haircut ideas">
-            {lowFadeStyles.map(([name, description], index) => (
+            {lowFadeStyles.map(([name, description, image], index) => (
               <article className="low-fade-item" key={name}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div className="low-fade-item-image">
+                  <img src={image} alt={`${name} haircut`} loading="lazy" />
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
                 <div>
                   <h3>{name}</h3>
                   <p>{description}</p>
@@ -481,6 +508,38 @@ function App() {
             <p className="eyebrow">BEFORE YOU SIT DOWN</p>
             <h3>Bring a reference. Say how high you want the fade. Leave room for your barber’s judgment.</h3>
             <a className="text-link" href="#contact">Ask a hair question <ArrowRight size={15} /></a>
+          </div>
+        </section>
+
+        <section className="trending-women-section section-wrap" id="trending-women">
+          <div className="trending-women-heading">
+            <div>
+              <p className="eyebrow">THE TREND EDIT — WOMEN</p>
+              <h2>20 Trending Hairstyles<br /><em>for Women.</em></h2>
+            </div>
+            <p>
+              The styles making waves now share an easy, wearable feeling: soft layers, flattering
+              shapes, and finishes that work beyond the salon chair.
+            </p>
+          </div>
+
+          <div className="trending-women-grid" aria-label="20 trending women hairstyle ideas">
+            {trendingWomenStyles.map(([name, description, image], index) => (
+              <article className="trending-women-card" key={name}>
+                <div className="trending-women-image">
+                  <img src={image} alt={`${name} hairstyle`} loading="lazy" />
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
+                <h3>{name}</h3>
+                <p>{description}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="barber-tip trending-tip">
+            <p className="eyebrow">THE BEST NEXT STEP</p>
+            <h3>Choose the shape for your hair type, then personalize the length and finish with your stylist.</h3>
+            <a className="text-link" href="#contact">Plan your next cut <ArrowRight size={15} /></a>
           </div>
         </section>
 
