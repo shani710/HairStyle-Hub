@@ -66,11 +66,12 @@ const styles = [
 const journalEntries = [
   {
     category: "THE CUT",
-    title: "What to ask for when you want a really good fringe",
-    date: "October 12, 2025",
+    title: "25 Best Low Fade Haircuts for Men",
+    date: "December 17, 2026",
     image:
-      "https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=1100&q=85",
-    alt: "Portrait of a woman with a soft fringe",
+      "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1100&q=85",
+    alt: "Barber finishing a modern low fade haircut",
+    href: "#low-fade",
   },
   {
     category: "GOOD HABITS",
@@ -88,6 +89,34 @@ const journalEntries = [
       "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1100&q=85",
     alt: "A welcoming neighborhood barbershop",
   },
+];
+
+const lowFadeStyles = [
+  ["Classic Low Fade", "A clean taper that starts just above the ear."],
+  ["Textured Crop", "Choppy length on top with a soft, low fade."],
+  ["Low Fade Quiff", "A polished quiff with an easy everyday taper."],
+  ["Buzz Cut Fade", "A close crop made sharper with a gradual blend."],
+  ["Side Part Fade", "Classic structure with a modern, understated edge."],
+  ["Curly Top Fade", "Natural texture kept long above a tight fade."],
+  ["Low Skin Fade", "Smooth scalp contrast with a controlled blend."],
+  ["French Crop Fade", "A blunt fringe balances a softly faded back."],
+  ["Pompadour Fade", "Volume at the front meets a clean low taper."],
+  ["Wavy Fringe Fade", "Loose fringe texture over a neat low fade."],
+  ["Comb Over Fade", "A tailored comb-over with seamless side detail."],
+  ["Tapered Afro Fade", "Shape and definition for naturally coily hair."],
+  ["Slicked Back Fade", "An elongated top styled back over a crisp fade."],
+  ["Short Textured Fringe", "A low-maintenance fringe with relaxed texture."],
+  ["Low Fade Mullet", "Short sides, lived-in top, and a longer back."],
+  ["Mohawk Fade", "A restrained mohawk that keeps the sides sharp."],
+  ["Temple Fade", "A subtle fade concentrated around the temples."],
+  ["Spiky Hair Fade", "Defined spikes for a playful, high-impact finish."],
+  ["Drop Fade", "The fade dips behind the ear for extra contour."],
+  ["Mid-Length Sweep", "Airy length swept to one side with a low fade."],
+  ["Military Fade", "Minimal, practical, and exceptionally neat."],
+  ["Messy Crop Fade", "Ruffled texture that looks better without overstyling."],
+  ["Bro Flow Fade", "Longer layers that flow back into a low taper."],
+  ["Hard Part Low Fade", "A precise shaved line adds definition."],
+  ["Low Fade with Beard", "Balanced facial hair makes the fade feel seamless."],
 ];
 
 function App() {
@@ -397,13 +426,61 @@ function App() {
             </div>
             <div className="journal-grid">
               {journalEntries.map((entry) => (
-                <a className="journal-card" href="#contact" key={entry.title}>
+                <a className="journal-card" href={entry.href || "#contact"} key={entry.title}>
                   <div className="journal-image"><img src={entry.image} alt={entry.alt} loading="lazy" /><span><ArrowUpRight size={17} /></span></div>
                   <div className="journal-meta"><span>{entry.category}</span><span>{entry.date}</span></div>
                   <h3>{entry.title}</h3>
                 </a>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="low-fade-section section-wrap" id="low-fade">
+          <div className="low-fade-heading">
+            <div>
+              <p className="eyebrow">THE STYLE GUIDE — MEN</p>
+              <h2>25 Best Low Fade<br /><em>Haircuts for Men.</em></h2>
+            </div>
+            <p>
+              Low fades keep the sides close without taking the style too far. They work with curls,
+              crops, classic parts, and almost every length on top — just tell your barber where you
+              want the fade to begin.
+            </p>
+          </div>
+
+          <div className="low-fade-feature">
+            <img
+              src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1100&q=85"
+              alt="Close view of a precisely blended low fade"
+              loading="lazy"
+            />
+            <div>
+              <span className="feature-label">THE SHORTLIST</span>
+              <h3>A low fade should feel like it belongs to you.</h3>
+              <p>
+                Choose the top length first. The amount of texture, height, or length determines
+                the overall mood; the fade simply gives it a sharper finish.
+              </p>
+            </div>
+          </div>
+
+          <div className="low-fade-list" aria-label="25 low fade haircut ideas">
+            {lowFadeStyles.map(([name, description], index) => (
+              <article className="low-fade-item" key={name}>
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3>{name}</h3>
+                  <p>{description}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="barber-tip">
+            <p className="eyebrow">BEFORE YOU SIT DOWN</p>
+            <h3>Bring a reference. Say how high you want the fade. Leave room for your barber’s judgment.</h3>
+            <a className="text-link" href="#contact">Ask a hair question <ArrowRight size={15} /></a>
           </div>
         </section>
 
