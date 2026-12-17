@@ -83,12 +83,13 @@ const journalEntries = [
     href: "#trending-women",
   },
   {
-    category: "PEOPLE",
-    title: "Meet the neighborhood barbers making space for everyone",
-    date: "October 02, 2025",
+    category: "THE KIDS EDIT",
+    title: "20 Kids Haircut Styles",
+    date: "December 17, 2026",
     image:
-      "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1100&q=85",
-    alt: "A welcoming neighborhood barbershop",
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1100&q=85",
+    alt: "Child showing a natural, neatly styled haircut",
+    href: "#kids-haircuts",
   },
 ];
 
@@ -141,6 +142,29 @@ const trendingWomenStyles = [
   ["Soft Ballet Bun", "A polished low bun with face-framing softness.", "https://images.unsplash.com/photo-1517365830460-955ce3ccd263?auto=format&fit=crop&w=700&q=85"],
   ["Copper Waves", "Deep, warm waves that make the cut feel vivid.", "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=700&q=85"],
   ["Grown-Out Layers", "Relaxed layers designed to look good between cuts.", "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=700&q=85"],
+];
+
+const kidsHaircuts = [
+  ["Classic Buzz Cut", "A close, even cut that stays neat with almost no styling.", "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=85"],
+  ["Textured Crop", "Short, soft texture that works for busy school mornings.", "https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=700&q=85"],
+  ["Kids Low Fade", "A clean low fade with an easy length left on top.", "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=85"],
+  ["Side Part", "A simple, polished part for a tidy everyday look.", "https://images.unsplash.com/photo-1517832606299-7ae9b72a186d?auto=format&fit=crop&w=700&q=85"],
+  ["Curly Top Fade", "Curls stay soft and defined above a neat fade.", "https://images.unsplash.com/photo-1536520002442-39764a41e987?auto=format&fit=crop&w=700&q=85"],
+  ["Classic Taper", "Gradual sides and back keep the haircut balanced.", "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=85"],
+  ["Short Curls", "Natural curls are shaped short for simple upkeep.", "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=85"],
+  ["French Crop", "A straight, soft fringe pairs with clipped sides.", "https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85"],
+  ["Crew Cut", "An even, practical cut with just enough length on top.", "https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=700&q=85"],
+  ["Spiky Short Hair", "A little product creates playful definition.", "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=700&q=85"],
+  ["Long Top Short Sides", "Extra top length gives room for a simple sweep.", "https://images.unsplash.com/photo-1566492031773-4f4e44671d66?auto=format&fit=crop&w=700&q=85"],
+  ["Wavy Fringe", "A soft fringe lets natural waves fall across the forehead.", "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=85"],
+  ["Bowl Cut", "A rounded outline brings back this clean, modern shape.", "https://images.unsplash.com/photo-1528892952291-009c663ce843?auto=format&fit=crop&w=700&q=85"],
+  ["Afro Fade", "Coils stay full on top with a neatly faded outline.", "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=700&q=85"],
+  ["Slick Back", "Short layers are combed back for a neat finish.", "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=85"],
+  ["Caesar Cut", "A short, level fringe keeps styling quick and easy.", "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=85"],
+  ["Drop Fade", "The fade curves neatly behind the ear.", "https://images.unsplash.com/photo-1545167622-3a6ac756afa4?auto=format&fit=crop&w=700&q=85"],
+  ["Messy Fringe", "A relaxed, tousled fringe works with natural movement.", "https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=700&q=85"],
+  ["Temple Fade", "Short sides highlight a soft crop through the top.", "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=85"],
+  ["Mohawk Fade", "A compact mohawk shape keeps the sides controlled.", "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=700&q=85"],
 ];
 
 function App() {
@@ -540,6 +564,38 @@ function App() {
             <p className="eyebrow">THE BEST NEXT STEP</p>
             <h3>Choose the shape for your hair type, then personalize the length and finish with your stylist.</h3>
             <a className="text-link" href="#contact">Plan your next cut <ArrowRight size={15} /></a>
+          </div>
+        </section>
+
+        <section className="kids-haircuts-section section-wrap" id="kids-haircuts">
+          <div className="kids-haircuts-heading">
+            <div>
+              <p className="eyebrow">THE KIDS EDIT — HAIRCUTS</p>
+              <h2>20 Kids Haircut<br /><em>Styles.</em></h2>
+            </div>
+            <p>
+              Comfortable, neat, and easy to maintain. These haircut ideas balance a polished shape
+              with the natural texture and movement of kids’ hair.
+            </p>
+          </div>
+
+          <div className="kids-haircuts-grid" aria-label="20 kids haircut styles">
+            {kidsHaircuts.map(([name, description, image], index) => (
+              <article className="kids-haircut-card" key={name}>
+                <div className="kids-haircut-image">
+                  <img src={image} alt={`${name} kids haircut`} loading="lazy" />
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                </div>
+                <h3>{name}</h3>
+                <p>{description}</p>
+              </article>
+            ))}
+          </div>
+
+          <div className="barber-tip kids-tip">
+            <p className="eyebrow">FOR A SMOOTHER CUT</p>
+            <h3>Bring a clear reference and allow extra time for a comfortable first appointment.</h3>
+            <a className="text-link" href="#contact">Ask a hair question <ArrowRight size={15} /></a>
           </div>
         </section>
 

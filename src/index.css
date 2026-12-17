@@ -230,6 +230,24 @@ img { display: block; max-width: 100%; }
 .dark .trending-women-card p { color: #bcbab1; }
 .trending-tip { margin-top: 62px; }
 
+.kids-haircuts-section { padding-top: 92px; padding-bottom: 105px; background: #f6f4ee; }
+.dark .kids-haircuts-section { background: #20211d; }
+.kids-haircuts-heading { display: grid; grid-template-columns: 1.25fr .75fr; align-items: end; gap: 8%; margin-bottom: 38px; }
+.kids-haircuts-heading h2 { margin: 0; font-family: "Playfair Display", serif; font-size: clamp(42px, 5vw, 64px); line-height: 1.05; letter-spacing: -.045em; font-weight: 500; }
+.kids-haircuts-heading h2 em { color: #a9684e; font-weight: 500; }
+.kids-haircuts-heading > p { max-width: 390px; margin: 0 0 5px; color: #73746b; font-size: 12px; line-height: 1.85; }
+.dark .kids-haircuts-heading > p { color: #bcbab1; }
+.kids-haircuts-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px 18px; }
+.kids-haircut-card { min-width: 0; }
+.kids-haircut-image { height: 280px; position: relative; overflow: hidden; background: #ded8cd; }
+.kids-haircut-image img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; transition: transform .6s ease; }
+.kids-haircut-card:hover .kids-haircut-image img { transform: scale(1.035); }
+.kids-haircut-image > span { position: absolute; top: 11px; left: 12px; color: #fff; font-family: "Playfair Display", serif; font-size: 12px; text-shadow: 0 1px 5px rgba(0,0,0,.45); }
+.kids-haircut-card h3 { margin: 13px 0 6px; font-family: "Playfair Display", serif; font-size: 18px; font-weight: 500; }
+.kids-haircut-card p { margin: 0; color: #83847b; font-size: 10px; line-height: 1.55; }
+.dark .kids-haircut-card p { color: #bcbab1; }
+.kids-tip { margin-top: 62px; }
+
 .newsletter-section { background: #69734f; color: #f6f4ee; padding: 68px 10%; }
 .newsletter-inner { display: grid; grid-template-columns: 1fr .8fr; align-items: center; gap: 10%; max-width: 1150px; margin: 0 auto; }
 .newsletter-inner .eyebrow { color: #e0dfd0; margin-bottom: 15px; }
@@ -301,6 +319,7 @@ img { display: block; max-width: 100%; }
   .care-section { gap: 6%; }
   .low-fade-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .trending-women-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kids-haircuts-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width: 680px) {
   .announcement-bar { font-size: 9px; }
@@ -369,6 +388,10 @@ img { display: block; max-width: 100%; }
   .trending-women-heading h2 { font-size: 43px; }
   .trending-women-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
   .trending-women-image { height: 55vw; max-height: 320px; }
+  .kids-haircuts-heading { grid-template-columns: 1fr; gap: 20px; }
+  .kids-haircuts-heading h2 { font-size: 43px; }
+  .kids-haircuts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+  .kids-haircut-image { height: 55vw; max-height: 320px; }
   .barber-tip { grid-template-columns: 1fr; align-items: start; padding: 28px 24px; }
   .barber-tip h3 { font-size: 20px; }
   .barber-tip .text-link { justify-self: start; }
